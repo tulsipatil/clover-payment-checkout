@@ -1,0 +1,10 @@
+# Copy this file to application-local.properties (gitignored) and fill in
+# your own values. application.properties activates the "local" profile by
+# default, so these override the defaults/placeholders there.
+
+spring.datasource.password=your_postgres_password
+
+clover.app-id=your_clover_app_id
+clover.app-secret=your_clover_app_secret
+clover.ecomm-public-key=your_ecomm_pakms_public_key
+clover.ecomm-private-key=your_ecomm_pakms_private_key

@@ -113,27 +113,27 @@ src/main/resources/static/   index.html, script.js, style.css (checkout UI)
 ## Screenshots
 
 **Connect to Clover**
-![Connect to Clover](docs/screenshots/connect.png)
+![Connect to Clover](screenshots/connect.png)
 
 **Checkout form**
-![Checkout form](docs/screenshots/checkout-form.png)
+![Checkout form](screenshots/checkout-form.png)
 
 **Successful payment result**
-![Successful payment](docs/screenshots/payment-success.png)
+![Successful payment](screenshots/payment-success.png)
 
 **Recent transactions**
-![Recent transactions](docs/screenshots/transactions.png)
+![Recent transactions](screenshots/transactions.png)
 
 ### Postman API calls
 
 **Create order**
-![Create order](docs/screenshots/postman-create-order.png)
+![Create order](screenshots/postman-create-order.png)
 
 **Add line item**
-![Add line item](docs/screenshots/postman-add-line-item.png)
+![Add line item](screenshots/postman-add-line-item.png)
 
 **Tokenize card**
-![Tokenize card](docs/screenshots/postman-tokenize.png)
+![Tokenize card](screenshots/postman-tokenize.png)
 
 **Create charge**
-![Create charge](docs/screenshots/postman-charge.png)
+![Create charge](screenshots/postman-charge.png)
